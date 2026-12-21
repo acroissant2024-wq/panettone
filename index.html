@@ -1411,19 +1411,35 @@
     const payName = selectedPay==="linepay"?"LINE Pay":"銀行轉帳";
     const dv = shipMode === "delivery", addr = get("f-addr"), feeTxt = money(CONFIG.宅配.運費);
 
-    // Google Forms 串接（與聖多諾黑預訂頁寫進同一張訂單表）
-    const GOOGLE_FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSfr7bGAneA6P5bw25tm4mGbAYqqQ4HWG3sNO2cMNr0e3kFR2g/formResponse";
-    const fd=new FormData();
-    fd.append("entry.751110428",  name);
-    fd.append("entry.1608593785", phone);
-    fd.append("entry.814125624",  type);
-    fd.append("entry.750592462",  letterVal||"—");
-    fd.append("entry.102950312",  qty);
-    fd.append("entry.2090225164", dv ? "宅配（" + md(CONFIG.宅配.寄出日) + " 寄出）" : date);
-    fd.append("entry.1482567989", dv ? "宅配" : time);
-    fd.append("entry.1060073663", payName);
-    fd.append("entry.975647713",  "【潘納朵尼預訂頁】" + (dv ? "【宅配】收件地址：" + addr + "｜運費 " + feeTxt + "（已含在應付金額）｜" : "") + "應付金額：" + total + (note ? "\n" + note : ""));
-    fetch(GOOGLE_FORM_URL,{method:"POST",mode:"no-cors",body:fd}).catch(()=>{});
+    // Google Forms 串接：潘納朵尼寫進「潘納朵尼預訂單」，聖多諾黑寫進原本的「聖多諾黑蛋糕預訂單」；
+    // 兩種一起訂時各寫一筆，並在備註互相註明
+    const SH_FORM_URL  = "https://docs.google.com/forms/d/e/1FAIpQLSfr7bGAneA6P5bw25tm4mGbAYqqQ4HWG3sNO2cMNr0e3kFR2g/formResponse";
+    const PAN_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScs_pMLKC5Ma74kmyfoy4aWGWYjytkkHPTrk46unw_IHoJRfQ/formResponse";
+    const groupLines = g => lines().filter(l => l.item.group === g);
+    const groupText  = g => groupLines(g).map(l => lineName(l) + (l.item.價格 ? "（NT$" + l.item.價格.toLocaleString("en-US") + "）" : "") + " ×" + l.qty).join("；");
+    const groupCount = g => groupLines(g).reduce((a2,l) => a2 + l.qty, 0);
+    const panN = groupCount("pan"), shN = groupCount("sh");
+    const panTxt = groupText("pan"), shTxt = groupText("sh");
+    const sendForm = (url, itemTxt, letterTxt, qtyTxt, remark) => {
+      const fd = new FormData();
+      fd.append("entry.751110428",  name);
+      fd.append("entry.1608593785", phone);
+      fd.append("entry.814125624",  itemTxt);
+      fd.append("entry.750592462",  letterTxt || "—");
+      fd.append("entry.102950312",  qtyTxt);
+      fd.append("entry.2090225164", dv ? "宅配（" + md(CONFIG.宅配.寄出日) + " 寄出）" : date);
+      fd.append("entry.1482567989", dv ? "宅配" : time);
+      fd.append("entry.1060073663", payName);
+      fd.append("entry.975647713",  remark + (note ? "\n" + note : ""));
+      fetch(url, {method:"POST", mode:"no-cors", body:fd}).catch(()=>{});
+    };
+    const shipTxt = dv ? "【宅配】收件地址：" + addr + "｜運費 " + feeTxt + "（已含在應付金額）｜" : "";
+    if(panN) sendForm(PAN_FORM_URL, panTxt, "", "共 " + panN + " 個",
+      "【潘納朵尼預訂頁】" + shipTxt +
+      (shN ? "【同時預訂聖多諾黑】" + shTxt + "（另記在聖多諾黑訂單表）｜兩項合計應付金額：" : "應付金額：") + total);
+    if(shN) sendForm(SH_FORM_URL, shTxt, letterVal, shN + " 個",
+      "【潘納朵尼預訂頁】" +
+      (panN ? "【同時預訂潘納朵尼】" + panTxt + "（另記在潘納朵尼訂單表）｜兩項合計應付金額：" : "應付金額：") + total);
 
     const rows=[
       ["姓名",name],["電話",phone],
