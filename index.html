@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panettone 義大利潘納朵尼｜聖誕預訂</title>
+<meta name="description" content="義大利水式酵母 17 小時長時間發酵、三天製作的潘納朵尼：台東紅烏龍、原味兩種口味，每顆 560g。聖誕預訂，指定日門市自取，或宅配到府。">
+<meta property="og:title" content="Panettone 義大利潘納朵尼｜聖誕預訂">
+<meta property="og:description" content="台東紅烏龍 / 原味，義大利水式酵母 17 小時長時間發酵，三天製作。指定日門市自取，或宅配到府。">
+<!-- 分享預覽（LINE / FB）：網址換了的話，下面三個網址要一起改 -->
+<link rel="canonical" href="https://acroissant2024-wq.github.io/panettone/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="A Croissant">
+<meta property="og:url" content="https://acroissant2024-wq.github.io/panettone/">
+<meta property="og:image" content="https://acroissant2024-wq.github.io/panettone/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C1410">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/hero-poster.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+  /* ── 潘納朵尼頁專用（其餘沿用 assets/base.css，與聖多諾黑頁同一套） ── */
+  :root{ --tea:#8A5A2B; }
+
+  /* HERO：影片背景 */
+  .hero-bg{background:var(--dark);filter:none}
+  .hero-bg video,.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(0.5) saturate(0.92)}
+  .hero-bg::after{z-index:1}
+
+  /* 口味：兩款上下並列，第二款左右對調 */
+  .product-img-main img{object-position:center 40%}
+  .flavour + .flavour{margin-top:72px}
+  .flavour .product-img-main,.flavour .product-img-small{display:block;cursor:zoom-in}
+  .flavour.flip .product-img-main{grid-column:2;grid-row:1 / span 2}
+  .flavour.flip .product-img-small{grid-column:1;grid-row:1}
+  .flavour.flip .product-info{grid-column:1;grid-row:2}
+  .flavour .price-list{margin-bottom:26px}
+  .flavour .product-name{font-size:min(32px,7.4vw)}
+  @media(min-width:701px){
+    /* 大圖撐滿整欄高度，底邊和右邊的說明欄對齊 */
+    .flavour .product-img-main{aspect-ratio:auto;min-height:100%}
+    .flavour .product-img-main img{position:absolute;inset:0}
+  }
+  @media(min-width:701px) and (max-width:900px){.flavour .product-name{font-size:25px}}
+  .flavour-cta{display:block;width:100%;text-align:center;text-decoration:none}
+  .flavour-cta.added{background:none;color:var(--gold-light)}
+  .flavour-cta.added:hover{background:rgba(184,149,90,0.12)}
+  #step-type{scroll-margin-top:84px}
+  @media(max-width:700px){
+    .flavour + .flavour{margin-top:48px}
+    .flavour.flip .product-img-main,.flavour.flip .product-img-small,.flavour.flip .product-info{grid-column:auto;grid-row:auto}
+  }
+
+  /* 一句話：香氣越放越濃 */
+  .statement{position:relative;background:var(--dark);padding:150px 40px;overflow:hidden;text-align:center}
+  .statement-bg{position:absolute;inset:-12% 0;background:url("assets/fruit-2.webp") center 55% / cover no-repeat;filter:brightness(0.3) saturate(0.85)}
+  .statement-inner{position:relative;max-width:820px;margin:0 auto}
+  .statement .sec-tag{color:var(--gold-light);margin-bottom:28px}
+  .statement-text{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(25px,4.3vw,46px);line-height:1.75;letter-spacing:3px;color:var(--cream)}
+  .statement-text em{font-style:normal;color:var(--gold-light)}
+  .statement-text .ch{display:inline-block}
+  @media(max-width:760px){.statement{padding:110px 22px}.statement-text{letter-spacing:1.5px}}
+  .price-num.tbc{font-family:"Noto Sans TC",sans-serif;font-size:13px;letter-spacing:2px;color:rgba(247,240,230,0.64)}
+
+  /* 製程 */
+  .process{background:var(--cream);padding:110px 40px}
+  .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;max-width:1000px;margin:0 auto}
+  .process-item{position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--dark)}
+  .process-item video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .process-cap{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 16px;background:linear-gradient(to top,rgba(28,20,16,0.9),transparent);color:var(--cream);z-index:1}
+  .process-cap .no{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;color:var(--gold-light);line-height:1}
+  .process-cap .t{display:block;font-size:14px;letter-spacing:3px;margin-top:6px;font-weight:400}
+  .process-cap .d{text-wrap:balance;display:block;font-size:12px;color:rgba(247,240,230,0.78);margin-top:5px;line-height:1.7;letter-spacing:0.5px}
+  @media(max-width:900px){
+    /* 平板：四欄太擠，改 2×2 */
+    .process-grid{grid-template-columns:1fr 1fr;max-width:640px}
+    .process-item{aspect-ratio:4/5}
+  }
+  @media(max-width:760px){
+    .process{padding:80px 16px}
+    .process-item{aspect-ratio:9/16}
+  }
+  /* 影片暫停／播放 */
+  .vt-ico{display:block;width:10px;height:12px;box-sizing:border-box;border-left:3px solid var(--cream);border-right:3px solid var(--cream)}
+  .paused .vt-ico{width:0;height:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent var(--cream);margin-left:3px}
+  .vid-toggle{position:absolute;right:18px;bottom:18px;z-index:2;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(212,180,131,0.5);border-radius:0;background:rgba(28,20,16,0.5);cursor:pointer;transition:border-color 0.3s,background 0.3s}
+  .vid-toggle:hover{border-color:var(--gold-light);background:rgba(28,20,16,0.75)}
+  .process-item{cursor:pointer}
+  .vt-badge{position:absolute;top:10px;right:10px;z-index:1;width:30px;height:30px;display:flex;align-items:center;justify-content:center;background:rgba(28,20,16,0.55);border:1px solid rgba(212,180,131,0.4);transition:background 0.3s}
+  .vt-badge .vt-ico{transform:scale(0.8)}
+  .process-item:hover .vt-badge{background:rgba(28,20,16,0.8)}
+  .process-item:focus-visible{outline-offset:-3px}
+
+  /* 食材 */
+  .ingredients{background:var(--white);padding:110px 40px}
+  .ing-layout{display:grid;grid-template-columns:1fr 1.05fr;gap:4px;max-width:1000px;margin:0 auto;align-items:stretch}
+  .ing-photos{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .ing-photos .reveal-img{min-height:0}
+  .ing-photos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .ing-list{background:var(--cream);padding:44px 44px 36px}
+  .ing-row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid rgba(42,31,21,0.08);align-items:baseline}
+  .ing-row:last-of-type{border-bottom:none}
+  .ing-row .k{font-size:12px;letter-spacing:3px;color:var(--gold-ink);white-space:nowrap}
+  .ing-row .v{font-size:13px;color:var(--dark);text-align:right;line-height:1.7}
+  .ing-foot{font-size:12px;color:var(--muted);line-height:2;margin-top:18px;padding-top:18px;border-top:1px solid rgba(42,31,21,0.08)}
+  @media(max-width:760px){
+    .ingredients{padding:80px 16px}
+    .ing-layout{grid-template-columns:1fr}
+    .ing-photos{aspect-ratio:3/2}
+    .ing-list{padding:28px 22px 24px}
+    .ing-row .v{font-size:14px}
+    .ing-foot,.addon-note{font-size:13px}
+  }
+
+  /* 同場預訂：聖多諾黑 */
+  .noel-main{cursor:default}
+  .noel-actions{display:flex;flex-direction:column;gap:10px}
+  .btn-line{display:block;text-align:center;border:1px solid rgba(42,31,21,0.25);color:var(--dark);font-size:12px;letter-spacing:3px;padding:14px 28px;text-decoration:none;transition:border-color 0.3s,color 0.3s;font-family:"Noto Sans TC",sans-serif}
+  .btn-line:hover{border-color:var(--gold);color:var(--gold-ink)}
+
+  /* 品項列：數量加減 */
+  .group-label{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin:0 0 12px}
+  .group-label a{color:var(--gold-ink);text-decoration:none;letter-spacing:1px;text-transform:none;font-size:12px;white-space:nowrap}
+  .group-label a:hover{text-decoration:underline}
+  .item-row{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 16px 14px 14px}
+  .item-side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+  .stepper{display:inline-flex;align-items:center;border:1px solid rgba(42,31,21,0.16);background:var(--white)}
+  .stepper button{width:44px;height:44px;border:none;background:none;font-size:17px;line-height:1;color:var(--dark);cursor:pointer;font-family:inherit;font-weight:300;transition:background 0.2s,color 0.2s}
+  .stepper button:hover:not(:disabled){background:var(--dark);color:var(--cream)}
+  .stepper button:disabled{color:rgba(42,31,21,0.2);cursor:default}
+  .stepper output{min-width:30px;text-align:center;font-size:14px;color:var(--dark);font-weight:400}
+  .type-card.selected .stepper{border-color:var(--gold)}
+  .type-badge.tea{color:var(--tea);border-color:rgba(138,90,43,0.45)}
+
+  .addon{margin-top:34px;border-top:1px solid rgba(42,31,21,0.08);padding-top:30px}
+  .addon-toggle{width:100%;display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 20px 14px 14px;border:1px dashed rgba(184,149,90,0.7);background:#FFFDF8;cursor:pointer;text-align:left;font-family:inherit;font-weight:300;color:inherit;transition:border-color 0.25s,background 0.25s}
+  .addon-toggle:hover{border-color:var(--gold);background:#FFF9EC}
+  .addon-toggle .plus{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold-deep);line-height:1;transition:transform 0.3s}
+  .addon.open .addon-toggle .plus{transform:rotate(45deg)}
+  .addon-body{display:none;margin-top:12px}
+  .addon.open .addon-body{display:block}
+  .addon-note{font-size:12px;color:var(--muted);line-height:1.9;margin-top:12px}
+  .letter-field{padding:4px 14px 18px 104px}
+
+  .a-lines{padding:6px 0 4px;border-bottom:1px solid rgba(247,240,230,0.08)}
+  .a-line{display:flex;justify-content:space-between;gap:14px;padding:7px 0;font-size:13px;line-height:1.6}
+  .a-line .n{color:var(--cream)}
+  .a-line .q{color:var(--gold-light);white-space:nowrap}
+  .a-lines .empty{font-size:13px;color:rgba(247,240,230,0.55);padding:7px 0}
+
+  @media(max-width:600px){
+    .item-row{grid-template-columns:58px minmax(0,1fr);gap:12px;padding:12px}
+    .item-side{grid-column:1 / -1;flex-direction:row;justify-content:space-between;align-items:center;padding-left:70px}
+    .addon-toggle{grid-template-columns:58px minmax(0,1fr) auto;gap:12px;padding:12px 14px 12px 12px}
+    .letter-field{padding:2px 12px 16px}
+    .a-line{font-size:14px}
+  }
+
+  /* 完成頁：回傳 LINE */
+  .ns-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 14px}
+  .ns-actions .btn-dark,.ns-actions .btn-line{padding:14px 10px;letter-spacing:2px;cursor:pointer;background-clip:padding-box}
+  .ns-actions .btn-line{background:var(--white)}
+  @media(max-width:480px){.ns-actions{grid-template-columns:1fr}}
+
+  /* 手機：固定在底部的預訂列 */
+  .order-bar{display:none}
+  @media(max-width:900px){
+    .order-bar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 14px calc(10px + env(safe-area-inset-bottom)) 18px;background:rgba(28,20,16,0.97);border-top:1px solid rgba(184,149,90,0.45);transform:translateY(110%);transition:transform 0.35s ease;visibility:hidden}
+    .order-bar.show{transform:none;visibility:visible}
+    .ob-text{min-width:0;display:flex;flex-direction:column;gap:2px}
+    .ob-k{font-size:12px;letter-spacing:1.5px;color:var(--gold-light);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .ob-v{font-size:14px;color:var(--cream);letter-spacing:0.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .ob-btn{flex:none;min-height:44px;padding:0 22px;border:none;border-radius:0;background:var(--gold);color:var(--dark);font-family:"Noto Sans TC",sans-serif;font-size:13px;font-weight:500;letter-spacing:3px;cursor:pointer}
+    .ob-btn:active{background:var(--gold-light)}
+    footer{padding-bottom:110px}
+  }
+
+  /* 兩個預訂頁之間的切換鈕（兩頁寫法相同） */
+  .page-switch{display:inline-flex;margin:-9px 0;border:1px solid rgba(212,180,131,0.5)}
+  .ps-item{position:relative;display:inline-flex;align-items:center;height:34px;padding:0 14px;font-size:12px;letter-spacing:2px;color:rgba(247,240,230,0.82);text-decoration:none;white-space:nowrap;transition:background 0.2s,color 0.2s}
+  .ps-item::after{content:"";position:absolute;inset:-5px 0}
+  .ps-item + .ps-item{border-left:1px solid rgba(212,180,131,0.5)}
+  .ps-item:hover{color:var(--gold-light);background:rgba(184,149,90,0.12)}
+  .ps-item[aria-current="page"],.ps-item[aria-current="page"]:hover{background:var(--gold);color:var(--dark);font-weight:500}
+  .nav-brand,.nav-link{white-space:nowrap}
+  @media(max-width:600px){
+    nav,nav.scrolled{padding-left:16px;padding-right:16px}
+    .ps-item{padding:0 9px;letter-spacing:1px}
+    .nav-link.m-hide{display:none}   /* 手機導覽列只留：切換鈕＋立即預訂 */
+  }
+  @media(max-width:380px){
+    .nav-brand{font-size:17px}
+    .nav-links{gap:10px}
+    .ps-item{padding:0 7px}
+  }
+
+  /* 取貨方式：門市自取／宅配到府 */
+  .mode-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}
+  .mode-opt{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-height:68px;padding:14px 16px;border:1px solid rgba(42,31,21,0.14);background:var(--white);font-family:inherit;font-weight:300;text-align:left;color:var(--text);cursor:pointer;transition:background 0.2s,border-color 0.2s,color 0.2s}
+  .mode-opt:hover{border-color:var(--gold)}
+  .mode-opt .mo-name{font-size:14px;letter-spacing:2px;font-weight:400}
+  .mode-opt .mo-sub{font-size:12px;letter-spacing:0.5px;color:var(--muted);line-height:1.6}
+  .mode-opt.selected{background:var(--dark);border-color:var(--dark);color:var(--cream)}
+  .mode-opt.selected .mo-sub{color:rgba(247,240,230,0.75)}
+  .mode-opt:disabled{cursor:not-allowed;background:transparent;color:var(--muted)}
+  .mode-opt:disabled:hover{border-color:rgba(42,31,21,0.14)}
+  .ship-pane .form-group{margin-bottom:0}
+  @media(max-width:600px){ .mode-opt{padding:12px 12px} .mode-opt .mo-sub{font-size:13px} }
+
+  /* 鍵盤操作看得到焦點 */
+  a,button,[role="button"]{-webkit-tap-highlight-color:transparent}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .nav-brand{text-decoration:none}
+  button.btn-dark{width:100%}
+  button.back-link{background:none;border:none;width:100%;font-family:inherit;font-weight:inherit}
+  .lightbox img{cursor:zoom-out}
+  .lightbox{visibility:hidden}
+  .lightbox.open{visibility:visible}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.order-bar{transition:none}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="nav-brand" href="#top">Panettone</a>
+  <div class="nav-links">
+    <span class="page-switch" role="group" aria-label="切換預訂品項">
+      <a class="ps-item" href="#top" aria-current="page">潘納朵尼</a>
+      <a class="ps-item" data-sh-link href="../saint-honore/">聖多諾黑</a>
+    </span>
+    <a class="nav-link m-hide" href="#notice">預訂須知</a>
+    <a class="nav-link" href="#order-sec">立即預訂</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.webp" aria-hidden="true" tabindex="-1">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="hero-inner">
+    <p class="hero-tag">Natale · 聖誕限定</p>
+    <h1><span class="hero-line"><span>Panettone</span></span><em class="hero-line"><span>義大利潘納朵尼</span></em></h1>
+    <p class="hero-sub">義大利水式酵母 17 小時長時間發酵<span class="m-hide">，</span><br class="m-br">每一顆都要花三天製作</p>
+    <div class="hero-btns">
+      <a class="btn-ghost" href="#products">兩種口味</a>
+      <a class="btn-fill" href="#order-sec">立即預訂</a>
+    </div>
+    <a class="hero-note" href="#order-sec"><span id="heroFirst">聖誕預訂開放中</span><i>·</i><br class="m-br"><span id="heroSecond">門市自取或宅配到府</span></a>
+  </div>
+  <button type="button" class="vid-toggle" id="heroToggle" aria-label="暫停背景影片"><span class="vt-ico" aria-hidden="true"></span></button>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <p class="sec-tag">Two Flavours</p>
+  <h2 class="sec-title">兩種口味</h2>
+  <p class="sec-sub">台東紅烏龍 / 原味 · 每顆 560 g</p>
+
+  <article class="flavour" id="fl-oolong">
+    <div class="product-layout">
+      <a class="product-img-main reveal-img" href="assets/dark-slices.webp" onclick="openLightbox(this);return false" aria-label="放大看台東紅烏龍潘納朵尼切片"><div class="reveal-curtain"></div>
+        <img src="assets/dark-slices.webp" alt="台東紅烏龍潘納朵尼切片" width="1000" height="1328" loading="lazy">
+      </a>
+      <a class="product-img-small reveal-img" href="assets/dark-crumb.webp" onclick="openLightbox(this);return false" aria-label="放大看台東紅烏龍潘納朵尼的組織"><div class="reveal-curtain"></div>
+        <img src="assets/dark-crumb.webp" alt="台東紅烏龍潘納朵尼的組織" width="1000" height="1328" loading="lazy">
+      </a>
+      <div class="product-info">
+        <h3 class="product-name">台東紅烏龍潘納朵尼<em>Taitung Red Oolong · 今年主打</em></h3>
+        <p class="product-desc">台東紅烏龍的蜜香和糖漬柑橘是同一個方向，不會打架，反而把橘皮、檸檬皮的酸甜襯得更立體。尾韻帶茶韻的甘甜，不膩口。把台灣的茶放進義大利經典裡。</p>
+        <div class="product-specs">
+          <div class="spec-row"><span class="spec-key">風味</span><span class="spec-val">紅烏龍蜜香 · 糖漬柑橘</span></div>
+        </div>
+        <div class="price-list">
+          <div class="price-row"><span class="price-size">560 g｜一顆</span><div class="price-num" data-price="oolong"></div></div>
+        </div>
+        <button type="button" class="btn-fill flavour-cta" data-add="oolong">預訂這款</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="flavour flip" id="fl-classic">
+    <div class="product-layout">
+      <a class="product-img-main reveal-img" href="assets/classic-loaf.webp" onclick="openLightbox(this);return false" aria-label="放大看原味潘納朵尼切面"><div class="reveal-curtain"></div>
+        <img src="assets/classic-loaf.webp" alt="原味潘納朵尼切面" width="1000" height="1500" loading="lazy">
+      </a>
+      <a class="product-img-small reveal-img" href="assets/classic-crumb.webp" onclick="openLightbox(this);return false" aria-label="放大看原味潘納朵尼的拉絲組織"><div class="reveal-curtain"></div>
+        <img src="assets/classic-crumb.webp" alt="原味潘納朵尼的拉絲組織" width="1000" height="1500" loading="lazy">
+      </a>
+      <div class="product-info">
+        <h3 class="product-name">原味潘納朵尼<em>Classico · 義大利經典</em></h3>
+        <p class="product-desc">最經典的義大利原味。糖漬橘皮、糖漬檸檬皮和麝香葡萄乾的果香最直接，大溪地香草的香氣貫穿整顆。喜歡傳統潘納朵尼的人選這個。</p>
+        <div class="product-specs">
+          <div class="spec-row"><span class="spec-key">風味</span><span class="spec-val">糖漬柑橘 · 麝香葡萄乾 · 香草</span></div>
+        </div>
+        <div class="price-list">
+          <div class="price-row"><span class="price-size">560 g｜一顆</span><div class="price-num" data-price="classic"></div></div>
+        </div>
+        <button type="button" class="btn-fill flavour-cta" data-add="classic">預訂這款</button>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <p class="sec-tag">How It's Made</p>
+  <h2 class="sec-title">三天，<em>做一顆</em></h2>
+  <p class="sec-sub">從養酵母、兩段式打麵糰，到出爐倒吊<br>數量沒辦法做太多</p>
+  <div class="process-grid">
+    <div class="process-item" role="button" tabindex="0">
+      <video muted loop playsinline preload="none" poster="assets/clip_0192.webp" aria-hidden="true" tabindex="-1"><source src="assets/clip_0192.mp4" type="video/mp4"></video>
+      <span class="vt-badge" aria-hidden="true"><span class="vt-ico"></span></span>
+      <div class="process-cap"><span class="no">01</span><span class="t">打麵糰</span><span class="d">兩段式攪拌，打到拉得出透光的薄膜</span></div>
+    </div>
+    <div class="process-item" role="button" tabindex="0">
+      <video muted loop playsinline preload="none" poster="assets/clip_0191.webp" aria-hidden="true" tabindex="-1"><source src="assets/clip_0191.mp4" type="video/mp4"></video>
+      <span class="vt-badge" aria-hidden="true"><span class="vt-ico"></span></span>
+      <div class="process-cap"><span class="no">02</span><span class="t">長時間發酵</span><span class="d">水式酵母發酵 17 小時，撐出細密的網狀筋膜</span></div>
+    </div>
+    <div class="process-item" role="button" tabindex="0">
+      <video muted loop playsinline preload="none" poster="assets/clip_0198.webp" aria-hidden="true" tabindex="-1"><source src="assets/clip_0198.mp4" type="video/mp4"></video>
+      <span class="vt-badge" aria-hidden="true"><span class="vt-ico"></span></span>
+      <div class="process-cap"><span class="no">03</span><span class="t">第二段麵糰</span><span class="d">再打一次，麵糰柔軟又有延展性</span></div>
+    </div>
+    <div class="process-item" role="button" tabindex="0">
+      <video muted loop playsinline preload="none" poster="assets/clip_0211.webp" aria-hidden="true" tabindex="-1"><source src="assets/clip_0211.mp4" type="video/mp4"></video>
+      <span class="vt-badge" aria-hidden="true"><span class="vt-ico"></span></span>
+      <div class="process-cap"><span class="no">04</span><span class="t">入模</span><span class="d">整圓放進紙模，出爐後倒吊放涼</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 一句話 -->
+<section class="statement" id="statement">
+  <div class="statement-bg" aria-hidden="true"></div>
+  <div class="statement-inner">
+    <p class="sec-tag">Buon Natale</p>
+    <p class="statement-text" id="statementText">糖漬柑橘和香草的香氣，<br>會隨著放置越來越濃。<br><em>放到聖誕節當天吃，剛剛好。</em></p>
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="ingredients" id="ingredients">
+  <p class="sec-tag">Ingredients</p>
+  <h2 class="sec-title">用了什麼</h2>
+  <p class="sec-sub">兩種口味皆使用義大利水式酵母，17 小時長時間發酵</p>
+  <div class="ing-layout">
+    <div class="ing-photos">
+      <div class="reveal-img"><div class="reveal-curtain"></div><img src="assets/fruit-1.webp" alt="糖漬橘皮、糖漬檸檬皮與麝香葡萄乾" width="1000" height="1500" loading="lazy"></div>
+      <div class="reveal-img"><div class="reveal-curtain"></div><img src="assets/yolks.webp" alt="蛋黃" width="1000" height="1500" loading="lazy"></div>
+    </div>
+    <div class="ing-list">
+      <div class="ing-row"><span class="k">麵粉</span><span class="v">義大利帕希尼米雷波雷麵粉</span></div>
+      <div class="ing-row"><span class="k">酵種</span><span class="v">義大利水式酵母</span></div>
+      <div class="ing-row"><span class="k">奶油</span><span class="v">萊斯克奶油</span></div>
+      <div class="ing-row"><span class="k">蛋</span><span class="v">葉黃素蛋</span></div>
+      <div class="ing-row"><span class="k">糖</span><span class="v">甜菜根糖</span></div>
+      <div class="ing-row"><span class="k">果乾</span><span class="v">義大利糖漬橘皮、糖漬檸檬皮<br>麝香葡萄乾</span></div>
+      <div class="ing-row"><span class="k">香草</span><span class="v">大溪地香草莢</span></div>
+      <div class="ing-row"><span class="k">茶</span><span class="v">台東紅烏龍（紅烏龍口味）</span></div>
+      <p class="ing-foot">切開是金黃色、可以拉絲的組織。<br>請小心食用，真的不小心會吃完一整顆。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 同場預訂：聖多諾黑 -->
+<section class="noel" id="together">
+  <p class="sec-tag">Order Together</p>
+  <h2 class="sec-title">和聖多諾黑<em>一起訂</em></h2>
+  <p class="sec-sub">同一張訂單、同一天取貨，一次付款</p>
+  <div class="noel-layout">
+    <div class="noel-main reveal-img"><div class="reveal-curtain"></div>
+      <img src="assets/sh-round.webp" alt="聖多諾黑圓形經典款" width="520" height="694" loading="lazy">
+    </div>
+    <div class="noel-info">
+      <p class="noel-kicker">Saint-Honoré · 手工訂製</p>
+      <div class="noel-name">聖多諾黑<em>焦糖香草 / 焦糖栗子</em></div>
+      <p class="noel-desc">千層酥底、焦糖泡芙圈，頂端鋪上香草馬斯卡彭鮮奶油。潘納朵尼的香氣越放越濃，聖多諾黑要當天吃完，聖誕桌上剛好一顆麵包、一個蛋糕。</p>
+      <div class="noel-specs">
+        <div class="spec-row"><span class="spec-key">圓形款</span><span class="spec-val">4 吋 / 6 吋 / 8 吋</span></div>
+        <div class="spec-row"><span class="spec-key">取貨</span><span class="spec-val">門市自取 · 需當日食用</span></div>
+      </div>
+      <div class="noel-price"><span class="price-size">4 吋起</span><div class="price-num"><span style="font-size:12px;font-family:'Noto Sans TC',sans-serif;font-weight:300;margin-right:2px">NT$</span>890</div></div>
+      <div class="noel-actions">
+        <button type="button" class="btn-dark" onclick="openAddon(true)">一起預訂聖多諾黑</button>
+        <a class="btn-line" data-sh-link href="../saint-honore/">看聖多諾黑完整介紹</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTICE -->
+<section class="notice-sec" id="notice">
+  <p class="sec-tag">Before You Order</p>
+  <h2 class="sec-title">預訂須知</h2>
+  <div class="notice-box">
+    <div class="notice-title">請於預訂前詳閱以下事項</div>
+    <div class="notice-list">
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>請至少於 <strong>取貨日前 <span data-cfg="lead"></span> 天</strong> 完成預訂</span>
+      </div>
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>
+          <strong>門市自取</strong> 僅限 <strong data-cfg="pickupDays"></strong><br>
+          <span style="color:var(--gold-light);font-size:12px;letter-spacing:0.5px">台中市西區美村路一段576巷21號1樓</span>
+        </span>
+      </div>
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>
+          <strong>宅配到府</strong> 統一於 <strong data-cfg="shipDay"></strong> 寄出<br>
+          <span style="font-size:12px;color:rgba(247,240,230,0.66)">宅配訂單收到 <span data-cfg="shipCutoff"></span> 為止｜運費 NT$ <span data-cfg="shipFee"></span></span>
+        </span>
+      </div>
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>自取時間 <strong>14:00 – 18:00</strong>，請勿提早或延遲取貨</span>
+      </div>
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>每一顆都要花 <strong>三天</strong> 製作，<strong>數量有限</strong></span>
+      </div>
+      <!-- 保存方式：常溫 14 天為 Kevin 2026-12-21 確認；其餘為一般做法 -->
+      <div class="notice-item" id="storageNote">
+        <span class="ni-dash">—</span>
+        <span>
+          <strong>常溫保存 14 天</strong>，請放在陰涼乾燥處，避免日曬與高溫，<strong>不需冷藏</strong><br>
+          <span style="font-size:12px;color:rgba(247,240,230,0.66)">開封後請密封保存，盡早食用完畢</span>
+        </span>
+      </div>
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>
+          自取可與 <strong>聖多諾黑</strong> 同一張訂單預訂、同日取貨<br>
+          <span style="font-size:12px;color:rgba(247,240,230,0.66)">聖多諾黑為冷藏蛋糕、無法宅配，請當日食用完畢，自取建議攜帶保冷袋</span>
+        </span>
+      </div>
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>
+          送出預訂後請於 <strong><span data-cfg="payDays"></span> 天內</strong> 完成付款並回傳官方 LINE，確認後訂單才成立
+        </span>
+      </div>
+      <div class="notice-item">
+        <span class="ni-dash">—</span>
+        <span>
+          取貨日前 3 天內 <strong>不可取消及退款</strong>，僅供更改日期<br>
+          <span style="font-size:12px;color:rgba(247,240,230,0.66)">取貨當日不可更改</span>
+        </span>
+      </div>
+    </div>
+    <div class="notice-alert">完成預訂即代表您已閱讀並同意以上所有須知</div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="order-sec" id="order-sec">
+  <p class="sec-tag">Pre-Order</p>
+  <h2 class="sec-title">填寫預訂資料</h2>
+  <p class="sec-sub">填寫完成後選擇付款方式<br>我們將於 24 小時內確認訂單</p>
+
+  <div class="order-facts">
+    <div><span class="k">門市自取</span><span class="v"><span data-cfg="pickupDays"></span>　14:00 – 18:00<br>台中市西區美村路一段576巷21號1樓</span></div>
+    <div><span class="k">宅配到府</span><span class="v"><span data-cfg="shipDay"></span> 統一寄出｜運費 NT$ <span data-cfg="shipFee"></span><br>訂單收到 <span data-cfg="shipCutoff"></span> 為止</span></div>
+  </div>
+
+  <!-- Step 1: Form -->
+  <div class="order-wrap" id="formCard">
+    <div class="form-card">
+
+      <!-- 01 品項 -->
+      <div class="step" id="step-type">
+        <div class="step-head">
+          <span class="step-no">01</span>
+          <div>
+            <h3 class="step-title">選擇品項與數量</h3>
+            <p class="step-hint">潘納朵尼與聖多諾黑可以放在同一張訂單</p>
+          </div>
+        </div>
+
+        <p class="group-label"><span>Panettone · 潘納朵尼</span></p>
+        <div class="type-list" id="panList"></div>
+
+        <div class="addon" id="addon">
+          <button type="button" class="addon-toggle" id="addonToggle" onclick="openAddon()" aria-expanded="false" aria-controls="addonBody">
+            <span class="type-thumb"><img src="assets/sh-round.webp" alt="" width="520" height="694" loading="lazy"></span>
+            <span>
+              <span class="type-name">一起預訂聖多諾黑</span>
+              <span class="type-meta">同一張訂單、同日自取｜NT$ 890 起</span>
+            </span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="addon-body" id="addonBody">
+            <p class="group-label" style="margin-top:22px"><span>Saint-Honoré · 聖多諾黑</span><a data-sh-link href="../saint-honore/" target="_blank" rel="noopener">看完整介紹 ↗</a></p>
+            <div class="type-list" id="shList"></div>
+            <p class="addon-note">聖多諾黑為冷藏蛋糕，需當日食用完畢；焦糖栗子限定款僅於 <span id="chestnutRange"></span> 供應。<br>聖多諾黑無法宅配；與潘納朵尼同一張訂單時，僅限 <span data-cfg="pickupDays"></span> 門市自取。</p>
+          </div>
+        </div>
+
+        <div class="error-msg" id="err-type">請至少選擇一個品項</div>
+      </div>
+
+      <!-- 02 取貨 -->
+      <div class="step" id="step-pickup">
+        <div class="step-head">
+          <span class="step-no">02</span>
+          <div>
+            <h3 class="step-title">取貨方式</h3>
+            <p class="step-hint">門市自取僅限 <span data-cfg="pickupDaysShort"></span><span class="m-hide">｜</span><br class="m-br">宅配統一於 <span data-cfg="shipDayShort"></span> 寄出，收單到 <span data-cfg="shipCutoff"></span></p>
+          </div>
+        </div>
+        <div class="mode-list" id="modeList" role="radiogroup" aria-label="取貨方式">
+          <button type="button" class="mode-opt selected" id="mode-pickup" role="radio" aria-checked="true" onclick="setMode('pickup')">
+            <span class="mo-name">門市自取</span><span class="mo-sub" id="mode-pickup-sub"></span>
+          </button>
+          <button type="button" class="mode-opt" id="mode-delivery" role="radio" aria-checked="false" onclick="setMode('delivery')">
+            <span class="mo-name">宅配到府</span><span class="mo-sub" id="mode-delivery-sub"></span>
+          </button>
+        </div>
+        <div class="ship-pane" id="shipPane" style="display:none">
+          <div class="form-group">
+            <label class="form-label" for="f-addr">收件地址<span class="req"> *</span></label>
+            <input type="text" class="form-input" id="f-addr" placeholder="縣市、區、路名與門牌號碼" autocomplete="street-address">
+            <div class="error-msg" id="err-addr">請填寫收件地址</div>
+          </div>
+          <p class="field-note">宅配運費 NT$ <span data-cfg="shipFee"></span>，已加進小計。統一於 <span data-cfg="shipDay"></span> 寄出，收件人與電話使用下方的聯絡資料。</p>
+        </div>
+        <div class="pickup-grid" id="pickupPane">
+          <div>
+            <span class="field-label">取貨日期<span class="req"> *</span></span>
+            <input type="hidden" id="f-date">
+            <div class="calendar-wrap" id="calendarWrap">
+              <div class="cal-header">
+                <button class="cal-nav" id="calPrev" onclick="calNav(-1)" type="button" aria-label="上個月">‹</button>
+                <div class="cal-month" id="calMonth"></div>
+                <button class="cal-nav" id="calNext" onclick="calNav(1)" type="button" aria-label="下個月">›</button>
+              </div>
+              <div class="cal-grid" id="calGrid">
+                <div class="cal-dow">日</div><div class="cal-dow">一</div>
+                <div class="cal-dow">二</div><div class="cal-dow">三</div>
+                <div class="cal-dow">四</div><div class="cal-dow">五</div>
+                <div class="cal-dow">六</div>
+              </div>
+            </div>
+            <div class="cal-legend">
+              <div class="cal-legend-item"><div class="cal-legend-dot" style="background:var(--gold)"></div>可預訂</div>
+              <div class="cal-legend-item"><div class="cal-legend-dot" style="background:rgba(42,31,21,0.15)"></div>不開放</div>
+            </div>
+            <div class="date-selected-note" id="date-hint"></div>
+            <div class="error-msg" id="err-date">請選擇取貨日期</div>
+          </div>
+          <div>
+            <span class="field-label">取貨時段<span class="req"> *</span></span>
+            <input type="hidden" id="f-time">
+            <div class="time-list" id="timeList"></div>
+            <div class="error-msg" id="err-time">請選擇取貨時段</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 聯絡資料 -->
+      <div class="step" id="step-contact">
+        <div class="step-head">
+          <span class="step-no">03</span>
+          <div>
+            <h3 class="step-title">聯絡資料</h3>
+            <p class="step-hint">訂單確認、取貨或出貨通知使用</p>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-name">姓名<span class="req"> *</span></label>
+            <input type="text" class="form-input" id="f-name" placeholder="您的姓名" autocomplete="name">
+            <div class="error-msg" id="err-name">請填寫姓名</div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-phone">聯絡電話<span class="req"> *</span></label>
+            <input type="tel" class="form-input" id="f-phone" placeholder="09xxxxxxxx" autocomplete="tel">
+            <div class="error-msg" id="err-phone">請填寫聯絡電話</div>
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label" for="f-note">備註 / 特殊需求</label>
+          <textarea class="form-textarea" id="f-note"></textarea>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 預訂明細 -->
+    <aside class="order-aside" id="orderAside">
+      <p class="aside-tag">Your Order</p>
+      <h3 class="aside-title">預訂明細</h3>
+      <div class="a-lines" id="sum-lines"></div>
+      <div class="a-row"><span class="k">取貨方式</span><span class="v" id="sum-mode">門市自取</span></div>
+      <div class="a-row" id="row-date"><span class="k">取貨日期</span><span class="v empty" id="sum-date">尚未選擇</span></div>
+      <div class="a-row" id="row-time"><span class="k">取貨時段</span><span class="v empty" id="sum-time">尚未選擇</span></div>
+      <div class="a-row" id="row-shipday" style="display:none"><span class="k">寄出日期</span><span class="v" data-cfg="shipDay"></span></div>
+      <div class="a-row" id="row-ship" style="display:none"><span class="k">宅配運費</span><span class="v" id="sum-ship"></span></div>
+      <div class="aside-total"><span class="k">小計</span><span class="v" id="sum-total">—</span></div>
+      <div class="aside-err" id="asideErr">尚有必填項目未完成</div>
+      <button class="submit-btn" type="button" onclick="goToPayment()">下一步 · 選擇付款方式</button>
+      <p class="aside-note"><span id="asideNoteLine">取貨時間僅限 14:00 – 18:00</span><br>完成預訂即代表已閱讀並同意預訂須知</p>
+    </aside>
+  </div>
+
+  <!-- Step 2: Payment -->
+  <div class="payment-step is-hidden" id="paymentStep">
+    <div class="payment-header">
+      <h3>選擇付款方式</h3>
+      <p>請選擇付款方式，完成後送出申請</p>
+    </div>
+
+    <div class="order-mini" id="orderMini"></div>
+
+    <div class="payment-methods">
+      <div class="pay-card" id="card-linepay" role="button" tabindex="0" onclick="selectPay('linepay')">
+        <div class="pay-kicker">QR Code</div>
+        <div class="pay-name">LINE Pay</div>
+        <div class="pay-desc">掃描 QR Code<br>立即付款</div>
+        <span class="check">✓</span>
+      </div>
+      <div class="pay-card" id="card-transfer" role="button" tabindex="0" onclick="selectPay('transfer')">
+        <div class="pay-kicker">ATM Transfer</div>
+        <div class="pay-name">銀行轉帳</div>
+        <div class="pay-desc">富邦銀行<br>ATM 轉帳</div>
+        <span class="check">✓</span>
+      </div>
+    </div>
+
+    <div class="pay-detail" id="detail-linepay">
+      <div class="linepay-qr"><img src="assets/linepay-qr.png" alt="LINE Pay QR Code" width="175" height="175" loading="lazy"></div>
+      <p class="linepay-note">
+        <strong>掃描上方 QR Code 付款</strong><br>
+        付款完成後請截圖傳給我們確認<br>
+        確認後訂單正式成立
+      </p>
+    </div>
+
+    <div class="pay-detail" id="detail-transfer">
+      <div class="transfer-table">
+        <div class="transfer-row"><span class="transfer-key">銀行</span><span class="transfer-val">富邦銀行（012）</span></div>
+        <div class="transfer-row"><span class="transfer-key">帳號</span><span class="transfer-val">82110000491368</span></div>
+        <div class="transfer-row"><span class="transfer-key">戶名</span><span class="transfer-val">一個可頌甜點店劉芷菱</span></div>
+      </div>
+      <p class="transfer-note">轉帳完成後請截圖傳給我們確認<br>確認後訂單正式成立</p>
+    </div>
+
+    <div id="pay-err" style="font-size:12px;color:#B5483C;text-align:center;margin-bottom:12px;display:none">請選擇付款方式</div>
+    <button class="confirm-btn" onclick="submitOrder()">確認送出預訂申請</button>
+    <button type="button" class="back-link" onclick="backToForm()">← 返回修改資料</button>
+  </div>
+
+  <!-- Success -->
+  <div class="success-card is-hidden" id="successCard">
+    <div class="success-icon">✦</div>
+    <h3>預訂申請已送出</h3>
+    <div class="order-summary" id="orderSummary"></div>
+    <div class="next-steps">
+      <p class="ns-title">完成訂購步驟</p>
+      <p>
+        請於 <strong><span data-cfg="payDaysZh"></span>天內</strong> 完成匯款，並回傳至官方 LINE 帳號<br>
+        <strong class="line-id" data-cfg="line"></strong><br>
+        回傳時請告知：
+      </p>
+      <ol>
+        <li>預訂表單上的 <strong>姓名</strong></li>
+        <li><strong>匯款後五碼</strong> 或 <strong>LINE Pay 截圖</strong></li>
+      </ol>
+      <div class="ns-actions">
+        <a class="btn-dark" id="lineBtn" href="#" target="_blank" rel="noopener">開啟官方 LINE</a>
+        <button type="button" class="btn-line" id="copyBtn">複製訂單內容</button>
+      </div>
+      <p class="ns-foot">待回覆確認即完成訂購<br>逾期未付款視同棄單</p>
+    </div>
+    <p id="successNote" style="font-size:13px;color:var(--muted);line-height:2">取貨時間僅限 <strong style="color:var(--text)">14:00 – 18:00</strong></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Panettone</div>
+      <p class="footer-tagline">義大利水式酵母 · 17 小時長時間發酵<br>聖誕限定，數量有限</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="#products">兩種口味</a>
+      <a href="#process">製作過程</a>
+      <a href="#notice">預訂須知</a>
+      <a href="#order-sec">立即預訂</a>
+      <a data-sh-link href="../saint-honore/">聖多諾黑預訂</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 A Croissant · Panettone</p>
+    <p>預訂制 · 門市自取／宅配</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="order-bar" id="orderBar" aria-hidden="true">
+  <div class="ob-text"><span class="ob-k" id="obK">Panettone · 560 g</span><span class="ob-v" id="obV">聖誕預訂開放中</span></div>
+  <button type="button" class="ob-btn" id="obBtn" tabindex="-1">立即預訂</button>
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" type="button" aria-label="關閉">✕</button>
+  <img id="lightbox-img" alt="">
+</div>
+
+<script>
+  // ══════════════════════════════════════════
+  // 🔧 自己可以改的設定（不需要找人幫忙）
+  // ══════════════════════════════════════════
+  const CONFIG = {
+    // 🍞 潘納朵尼品項。價格填數字（例如 1280）；填 0 會顯示「價格待確認」
+    潘納朵尼: [
+      { id:"oolong",  名稱:"台東紅烏龍潘納朵尼", 規格:"560 g", 價格:1180, 標籤:"今年主打", 圖:"assets/dark-slices.webp" },
+      { id:"classic", 名稱:"原味潘納朵尼",       規格:"560 g", 價格:1080, 標籤:"",         圖:"assets/classic-loaf.webp" },
+    ],
+    潘納朵尼每款上限: 6,       // 一張訂單每種口味最多幾顆
+    minDays潘納朵尼: 3,        // 最少提前幾天預訂
+
+    // 🍞 潘納朵尼只在這個區間內的「開放日期」供應
+    潘納朵尼區間: { 起: "2026-12-01", 迄: "2027-01-31" },
+
+    // 🚚 潘納朵尼怎麼拿
+    // 只有列在這裡的日期可以到門市自取（也要同時列在下面的「開放日期」裡）；其他一律走宅配
+    潘納朵尼自取日期: ["2026-12-26", "2026-12-27"],
+    // 宅配：開放填 true，關掉填 false；運費單位是元，每張訂單收一次
+    // 寄出日：宅配訂單統一在這天寄出。提前天數：寄出日前幾天截止收單（3 → 12/25 收完），過了頁面會自動關掉宅配
+    宅配: { 開放: true, 運費: 190, 寄出日: "2026-12-28", 提前天數: 3 },
+
+    // 🍰 聖多諾黑（與聖多諾黑預訂頁的款式、價格保持一致）
+    聖多諾黑: [
+      { id:"sh-round-4",  名稱:"圓形款 4吋",        說明:"焦糖香草｜1–2 人", 價格:890,  圖:"assets/sh-round.webp" },
+      { id:"sh-round-6",  名稱:"圓形款 6吋",        說明:"焦糖香草｜3–4 人", 價格:1380, 圖:"assets/sh-round.webp" },
+      { id:"sh-round-8",  名稱:"圓形款 8吋",        說明:"焦糖香草｜5–8 人", 價格:1760, 圖:"assets/sh-round.webp" },
+      { id:"sh-chestnut", 名稱:"焦糖栗子限定款 4吋", 說明:"焦糖栗子｜僅 1 月供應", 價格:920, 圖:"assets/sh-chestnut.webp", 限定:"chestnut" },
+      { id:"sh-letter",   名稱:"字母/數字客製款 8吋", 說明:"焦糖香草｜需填寫字母或數字", 價格:1760, 圖:"assets/sh-letter.webp", 客製:true },
+    ],
+    聖多諾黑每款上限: 3,
+    minDays聖多諾黑: 3,
+    // 🌰 焦糖栗子限定款：只在這個區間內的開放日期供應
+    焦糖栗子區間: { 起: "2027-01-01", 迄: "2027-01-31" },
+
+    // 取貨時段（可新增或刪除）
+    取貨時段: [
+      "14:00 – 15:00",
+      "15:00 – 16:00",
+      "16:00 – 17:00",
+      "17:00 – 18:00",
+    ],
+
+    // ✅ 開放取貨日期（格式：YYYY-MM-DD），與聖多諾黑預訂頁相同
+    // 只有列在這裡的日期才能被選擇；要新增就往下加，要移除就刪掉那行
+    開放日期: {
+      "2026-12-24": "當日門市無營業，僅供預訂取貨",
+      "2026-12-25": "當日門市無營業，僅供預訂取貨",
+      "2026-12-26": "當日門市無營業，僅供預訂取貨",
+      "2026-12-27": "當日門市無營業，僅供預訂取貨",
+      "2026-12-31": "當日門市無營業，僅供預訂取貨",
+      "2027-01-02": "當日門市無營業，僅供預訂取貨",
+      "2027-01-03": "當日門市無營業，僅供預訂取貨",
+      "2027-01-07": "當日門市無營業，僅供預訂取貨",
+      "2027-01-08": "當日門市無營業，僅供預訂取貨",
+      "2027-01-09": "當日門市無營業，僅供預訂取貨",
+      "2027-01-10": "當日門市無營業，僅供預訂取貨",
+      "2027-01-14": "當日門市無營業，僅供預訂取貨",
+      "2027-01-15": "當日門市無營業，僅供預訂取貨",
+      "2027-01-16": "當日門市無營業，僅供預訂取貨",
+      "2027-01-17": "當日門市無營業，僅供預訂取貨",
+      "2027-01-21": "當日門市無營業，僅供預訂取貨",
+      "2027-01-23": "當日門市無營業，僅供預訂取貨",
+      "2027-01-24": "當日門市無營業，僅供預訂取貨",
+      "2027-01-28": "當日門市無營業，僅供預訂取貨",
+      "2027-01-29": "當日門市無營業，僅供預訂取貨",
+      "2027-01-30": "當日門市無營業，僅供預訂取貨",
+      "2027-01-31": "當日門市無營業，僅供預訂取貨",
+    },
+
+    // 聖多諾黑預訂頁的網址（兩頁放在同一個網域底下時，用相對路徑即可）
+    聖多諾黑網址: "../saint-honore/",
+
+    // LINE 官方帳號
+    lineID: "@852avowy",
+
+    // 匯款期限（天）
+    匯款期限: 2,
+  };
+  // ══════════════════════════════════════════
+
+  // ── 小工具 ──
+  const $ = id => document.getElementById(id);
+  const go = id => $(id).scrollIntoView({behavior:"smooth"});
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const ymd = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+  const DOW = ["日","一","二","三","四","五","六"];
+  const ZH_NUM = ["零","一","兩","三","四","五","六","七","八","九","十"];
+  function prettyDate(s){
+    const [y,m,d] = s.split("-").map(Number);
+    return m + " 月 " + d + " 日（" + DOW[new Date(y, m-1, d).getDay()] + "）";
+  }
+  const money = n => "NT$ " + n.toLocaleString("en-US");
+  const inRange = (ds, r) => ds >= r.起 && ds <= r.迄;
+  function dateRangeText(list){
+    if(!list.length) return "";
+    const f = list[0], l = list[list.length-1];
+    return (+f.slice(5,7)) + "/" + (+f.slice(8)) + " – " + (+l.slice(5,7)) + "/" + (+l.slice(8));
+  }
+
+  const OPEN_DATES = Object.keys(CONFIG.開放日期).sort();
+  // 潘納朵尼可以門市自取的日期
+  const PAN_DATES = OPEN_DATES.filter(ds => inRange(ds, CONFIG.潘納朵尼區間) && CONFIG.潘納朵尼自取日期.includes(ds));
+  // 宅配最後收單日＝寄出日往前推「提前天數」
+  const SHIP_CUTOFF = (function(){
+    const s = CONFIG.宅配.寄出日, d = new Date(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8));
+    d.setDate(d.getDate() - (CONFIG.宅配.提前天數 || 0));
+    return ymd(d);
+  })();
+  const SHIP_ON = !!(CONFIG.宅配 && CONFIG.宅配.開放) && ymd(new Date()) <= SHIP_CUTOFF;
+  const md = ds => (+ds.slice(5,7)) + "/" + (+ds.slice(8));
+  const mdDow = ds => md(ds) + "（" + DOW[new Date(+ds.slice(0,4), +ds.slice(5,7)-1, +ds.slice(8)).getDay()] + "）";
+  const CHESTNUT_DATES = OPEN_DATES.filter(ds => inRange(ds, CONFIG.焦糖栗子區間));
+
+  const PAN = CONFIG.潘納朵尼, SH = CONFIG.聖多諾黑;
+  const ITEMS = {};
+  PAN.forEach(p => ITEMS[p.id] = Object.assign({group:"pan", max:CONFIG.潘納朵尼每款上限}, p));
+  SH.forEach(p => ITEMS[p.id] = Object.assign({group:"sh", max:CONFIG.聖多諾黑每款上限}, p));
+
+  // 設定值帶進頁面文字
+  document.querySelectorAll("[data-cfg]").forEach(el=>{
+    const k = el.dataset.cfg;
+    el.textContent = k==="lead" ? CONFIG.minDays潘納朵尼
+      : k==="payDays" ? CONFIG.匯款期限
+      : k==="payDaysZh" ? (ZH_NUM[CONFIG.匯款期限] || CONFIG.匯款期限)
+      : k==="pickupDays" ? (PAN_DATES.map(mdDow).join("、") || "指定日期")
+      : k==="pickupDaysShort" ? (PAN_DATES.map(md).join("、") || "指定日期")
+      : k==="shipDay" ? mdDow(CONFIG.宅配.寄出日)
+      : k==="shipCutoff" ? mdDow(SHIP_CUTOFF)
+      : k==="shipDayShort" ? md(CONFIG.宅配.寄出日)
+      : k==="shipFee" ? CONFIG.宅配.運費.toLocaleString("en-US")
+      : k==="line" ? CONFIG.lineID : "";
+  });
+  document.querySelectorAll("[data-sh-link]").forEach(a => a.href = CONFIG.聖多諾黑網址);
+  document.querySelectorAll("[data-price]").forEach(el=>{
+    const p = ITEMS[el.dataset.price].價格;
+    if(p) el.innerHTML = "<span>NT$</span>" + p.toLocaleString("en-US");
+    else { el.textContent = "價格待確認"; el.classList.add("tbc"); }
+  });
+  $("chestnutRange").textContent = dateRangeText(CHESTNUT_DATES) || "指定期間";
+
+  // 還來得及預訂的自取日（依「提前幾天」自動算），帶進主視覺與手機底部列
+  const PICKUP_LEFT = (function(){
+    const d = new Date(); d.setDate(d.getDate() + CONFIG.minDays潘納朵尼);
+    return PAN_DATES.filter(ds => ds >= ymd(d));
+  })();
+  const FIRST_PICKUP = PICKUP_LEFT.length
+    ? PICKUP_LEFT.map(md).join("、") + " 自取" + (SHIP_ON ? "・可宅配" : "")
+    : (SHIP_ON ? "宅配收單到 " + md(SHIP_CUTOFF) : "潘納朵尼預訂已截止");
+  // 自取和宅配都截止 → 潘納朵尼不能再加進訂單
+  const PAN_CLOSED = !PICKUP_LEFT.length && !SHIP_ON;
+  if(PICKUP_LEFT.length){
+    $("heroFirst").textContent = PICKUP_LEFT.map(mdDow).join("、") + " 門市自取";
+    $("heroSecond").textContent = SHIP_ON ? "宅配 " + md(CONFIG.宅配.寄出日) + " 統一寄出" : "可與聖多諾黑同日取貨";
+  } else if(SHIP_ON){
+    $("heroFirst").textContent = "宅配 " + md(CONFIG.宅配.寄出日) + " 統一寄出";
+    $("heroSecond").textContent = "訂單收到 " + mdDow(SHIP_CUTOFF) + " 為止";
+  } else {
+    $("heroFirst").textContent = "潘納朵尼預訂已截止";
+    $("heroSecond").textContent = "聖多諾黑仍可預訂";
+  }
+  $("lineBtn").href = "https://line.me/R/ti/p/" + encodeURIComponent(CONFIG.lineID);
+
+  // Nav
+  window.addEventListener("scroll",()=>$("nav").classList.toggle("scrolled",scrollY>60));
+
+  // ══════════════════════════════════════════
+  // 🛒 訂單：潘納朵尼＋聖多諾黑放在同一張
+  // ══════════════════════════════════════════
+  const cart = {};                       // { 品項 id: 數量 }
+  Object.keys(ITEMS).forEach(id => cart[id] = 0);
+  let letter = "";
+
+  // 兩個預訂頁共用的暫存（同一個網域才會互通；24 小時後失效）
+  const STORE_KEY = "acl_preorder_cart_v1";
+  function loadShared(){
+    try{
+      const d = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if(!d || Date.now() - d.t > 864e5) return;
+      Object.keys(d.items || {}).forEach(id=>{
+        if(ITEMS[id] && !(ITEMS[id].group === "pan" && PAN_CLOSED)) cart[id] = Math.max(0, Math.min(ITEMS[id].max, +d.items[id] || 0));
+      });
+      letter = String(d.letter || "").slice(0,3);
+    }catch(e){}
+  }
+  function saveShared(){
+    try{
+      const items = {};
+      Object.keys(cart).forEach(id => { if(cart[id]) items[id] = cart[id]; });
+      localStorage.setItem(STORE_KEY, JSON.stringify({items, letter, t:Date.now()}));
+    }catch(e){}
+  }
+
+  const lines = () => Object.keys(ITEMS).filter(id => cart[id] > 0).map(id => ({item:ITEMS[id], qty:cart[id]}));
+  const hasGroup = g => lines().some(l => l.item.group === g);
+  const hasChestnut = () => cart["sh-chestnut"] > 0;
+
+  // 取貨方式：pickup 門市自取｜delivery 宅配到府（蛋糕不能寄，含聖多諾黑的訂單只能自取）
+  let shipMode = "pickup";
+  const shipFee = () => shipMode === "delivery" ? CONFIG.宅配.運費 : 0;
+  const canDeliver = () => SHIP_ON && !hasGroup("sh");
+  const pickupLeft = () => allowedDates().filter(ds => ds >= calMinDate);
+  // 依目前的品項決定哪個方式可以選，並更新畫面
+  function syncMode(){
+    const left = pickupLeft(), pk = left.length > 0, dv = canDeliver();
+    if(shipMode === "delivery" && !dv) shipMode = "pickup";
+    if(shipMode === "pickup" && !pk && dv) shipMode = "delivery";
+    const isDv = shipMode === "delivery";
+    const bp = $("mode-pickup"), bd = $("mode-delivery");
+    bp.disabled = !pk && dv;
+    bd.disabled = !dv;
+    bp.classList.toggle("selected", !isDv); bd.classList.toggle("selected", isDv);
+    bp.setAttribute("aria-checked", String(!isDv)); bd.setAttribute("aria-checked", String(isDv));
+    $("mode-pickup-sub").textContent = pk
+      ? (hasGroup("sh") && !hasGroup("pan") ? "依開放日期取貨" : left.map(mdDow).join("、"))
+      : (hasGroup("sh") ? "沒有共同的取貨日" : "自取預訂已截止");
+    $("mode-delivery-sub").textContent = dv ? md(CONFIG.宅配.寄出日) + " 寄出・運費 " + money(CONFIG.宅配.運費)
+      : (SHIP_ON ? "聖多諾黑無法宅配" : "宅配已截止");
+    $("pickupPane").style.display = isDv ? "none" : "";
+    $("shipPane").style.display = isDv ? "" : "none";
+  }
+  function setMode(m){
+    if(m === shipMode || (m === "delivery" && !canDeliver())) return;
+    shipMode = m;
+    ["date","time","addr"].forEach(clearErr);
+    $("f-addr").classList.remove("error");
+    syncMode();
+    updateSummary();
+    if(window.gsap) gsap.fromTo(m === "delivery" ? "#shipPane" : "#pickupPane",{opacity:0,y:8},{opacity:1,y:0,duration:0.4,ease:"power2.out",clearProps:"transform"});
+  }
+
+  function priceHTML(p){
+    return p ? `<span class="type-price"><small>NT$</small>${p.toLocaleString("en-US")}</span>`
+             : `<span class="type-price tbc">價格待確認</span>`;
+  }
+  function rowHTML(it){
+    const meta = it.group==="pan" ? it.規格 + "｜一顆" : it.說明;
+    const badge = it.標籤 ? `<span class="type-badge tea">${esc(it.標籤)}</span>` : "";
+    const letterField = it.客製 ? `
+      <div class="letter-field" id="letter-field">
+        <label class="field-label" for="f-letter">客製字母或數字<span class="req"> *</span></label>
+        <input type="text" class="form-input" id="f-letter" placeholder="字母 A–Z、數字 1–9" maxlength="3">
+        <div class="field-note">字母填寫 A–Z、數字 1–9；特殊字體請私訊官方 LINE 討論</div>
+        <div class="error-msg" id="err-letter">請填寫客製字母或數字</div>
+      </div>` : "";
+    return `
+      <div class="type-card" id="card-${it.id}">
+        <div class="item-row">
+          <span class="type-thumb"><img src="${it.圖}" alt="" width="72" height="72" loading="lazy"></span>
+          <span>
+            <span class="type-name">${esc(it.名稱)}${badge}</span>
+            <span class="type-meta">${esc(meta)}</span>
+          </span>
+          <span class="item-side">
+            ${priceHTML(it.價格)}
+            <span class="stepper" role="group" aria-label="${esc(it.名稱)} 數量">
+              <button type="button" data-step="-1" data-id="${it.id}" aria-label="減少">−</button>
+              <output id="qty-${it.id}">0</output>
+              <button type="button" data-step="1" data-id="${it.id}" aria-label="增加">+</button>
+            </span>
+          </span>
+        </div>
+        ${letterField}
+      </div>`;
+  }
+  $("panList").innerHTML = PAN.map(p => rowHTML(ITEMS[p.id])).join("");
+  $("shList").innerHTML = SH.map(p => rowHTML(ITEMS[p.id])).join("");
+
+  document.querySelectorAll(".stepper button").forEach(b=>{
+    b.addEventListener("click",()=>{
+      const id = b.dataset.id, it = ITEMS[id];
+      cart[id] = Math.max(0, Math.min(it.max, cart[id] + Number(b.dataset.step)));
+      onCartChange(id);
+    });
+  });
+  $("f-letter").addEventListener("input",()=>{
+    letter = $("f-letter").value.trim();
+    $("f-letter").classList.remove("error");
+    clearErr("letter"); saveShared(); updateSummary();
+  });
+
+  function paintCart(){
+    Object.keys(ITEMS).forEach(id=>{
+      const it = ITEMS[id], q = cart[id];
+      $("qty-"+id).textContent = q;
+      $("card-"+id).classList.toggle("selected", q > 0);
+      const [minus, plus] = $("card-"+id).querySelectorAll(".stepper button");
+      minus.disabled = q <= 0; plus.disabled = q >= it.max || (it.group === "pan" && PAN_CLOSED);
+    });
+    $("letter-field").style.display = cart["sh-letter"] > 0 ? "block" : "none";
+    document.querySelectorAll("[data-add]").forEach(b=>{
+      const q = cart[b.dataset.add];
+      b.textContent = q ? "已選 " + q + " 顆｜前往預訂" : (PAN_CLOSED ? "預訂已截止" : "預訂這款");
+      if(PAN_CLOSED && !q){ b.setAttribute("aria-disabled","true"); b.style.opacity = "0.55"; b.style.cursor = "not-allowed"; }
+      b.classList.toggle("added", q > 0);
+    });
+    updateBar();
+  }
+
+  // 口味區的「預訂這款」：加進訂單並帶到預訂表單
+  document.querySelectorAll("[data-add]").forEach(b=>{
+    b.addEventListener("click",()=>{
+      const id = b.dataset.add;
+      if(!cart[id]){ if(PAN_CLOSED) return; cart[id] = 1; onCartChange(id); }
+      $("step-type").scrollIntoView({behavior:"smooth", block:"start"});
+    });
+  });
+
+  // 手機底部的預訂列：還沒到表單時帶人過去；在表單裡時顯示已選內容與「下一步」
+  function updateBar(){
+    const bar = $("orderBar");
+    if(!bar || typeof totals !== "function") return;
+    const formOpen = !$("formCard").classList.contains("is-hidden");
+    const r = $("formCard").getBoundingClientRect();
+    const inForm = formOpen && r.top < innerHeight * 0.55 && r.bottom > 140;
+    const reachedSubmit = $("orderAside").getBoundingClientRect().top < innerHeight - 70;
+    const show = formOpen && scrollY > innerHeight * 0.6 && !reachedSubmit;
+    const t = totals();
+    $("obK").textContent = t.n ? "已選 " + t.n + " 件" : "Panettone · 560 g";
+    $("obV").textContent = t.n ? totalText() : (FIRST_PICKUP || "聖誕預訂開放中");
+    const btn = $("obBtn");
+    btn.textContent = inForm ? (t.n ? "下一步" : "選擇品項") : (t.n ? "前往預訂" : "立即預訂");
+    btn.dataset.mode = inForm && t.n ? "next" : "go";
+    btn.tabIndex = show ? 0 : -1;
+    bar.classList.toggle("show", show);
+    bar.setAttribute("aria-hidden", String(!show));
+  }
+  $("obBtn").addEventListener("click",()=>{
+    if($("obBtn").dataset.mode === "next") goToPayment();
+    else $("step-type").scrollIntoView({behavior:"smooth", block:"start"});
+  });
+  (function(){
+    let tick = false;
+    const on = () => { if(tick) return; tick = true; requestAnimationFrame(()=>{ tick = false; updateBar(); }); };
+    window.addEventListener("scroll", on, {passive:true});
+    window.addEventListener("resize", on);
+  })();
+
+  function onCartChange(changedId){
+    paintCart();
+    clearErr("type");
+    saveShared();
+    calMinDate = minDate();
+    syncMode();
+    const cur = $("f-date").value;
+    if(cur && !dateNote(cur)){
+      // 已選的日期不適用目前的品項 → 清掉請客人重選
+      $("f-date").value = "";
+      setHint((limitNote() || "目前的品項無法於原本選的日期取貨") + "，請重新選擇取貨日期", true);
+    } else if(!cur){
+      setHint(limitNote(), false);
+    }
+    if(!$("f-date").value) jumpToFirstOpen();
+    renderCal();
+    updateSummary();
+    if(changedId && window.gsap && cart[changedId] > 0){
+      gsap.fromTo("#card-"+changedId,{scale:0.985},{scale:1,duration:0.4,ease:"back.out(2.5)",clearProps:"transform"});
+    }
+  }
+
+  // 展開「一起預訂聖多諾黑」
+  function openAddon(scroll){
+    const box = $("addon"), willOpen = scroll ? true : !box.classList.contains("open");
+    box.classList.toggle("open", willOpen);
+    $("addonToggle").setAttribute("aria-expanded", willOpen);
+    if(willOpen && window.gsap) gsap.fromTo("#addonBody",{opacity:0,y:10},{opacity:1,y:0,duration:0.45,ease:"power2.out",clearProps:"transform"});
+    if(scroll) $("addon").scrollIntoView({behavior:"smooth", block:"center"});
+  }
+
+  // 取貨時段按鈕
+  (function(){
+    const box = $("timeList");
+    CONFIG.取貨時段.forEach(t=>{
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "pill"; b.textContent = t;
+      b.onclick = () => {
+        box.querySelectorAll(".pill").forEach(el=>el.classList.remove("selected"));
+        b.classList.add("selected");
+        $("f-time").value = t;
+        clearErr("time"); updateSummary();
+      };
+      box.appendChild(b);
+    });
+  })();
+
+  function clearErr(key){
+    const e = $("err-"+key); if(e) e.classList.remove("show");
+    $("asideErr").classList.remove("show");
+  }
+
+  // ── Calendar ──
+  let calYear, calMonth, calMinDate;
+
+  function minDate(){
+    let days = CONFIG.minDays潘納朵尼;
+    if(hasGroup("sh")) days = hasGroup("pan") ? Math.max(days, CONFIG.minDays聖多諾黑) : CONFIG.minDays聖多諾黑;
+    const d = new Date(); d.setDate(d.getDate() + days);
+    return ymd(d);
+  }
+
+  // 目前的品項組合可以取貨的日期
+  function allowedDates(){
+    let pool = OPEN_DATES;
+    if(hasGroup("pan") || !hasGroup("sh")) pool = pool.filter(ds => PAN_DATES.includes(ds));
+    if(hasChestnut()) pool = pool.filter(ds => CHESTNUT_DATES.includes(ds));
+    return pool;
+  }
+
+  // 這一天能不能選？可以就回傳取貨說明，不行回傳空字串
+  function dateNote(ds){
+    if(ds < calMinDate) return "";
+    return allowedDates().includes(ds) ? (CONFIG.開放日期[ds] || "門市取貨") : "";
+  }
+
+  // 限定品項的供應期間提示
+  function limitNote(){
+    if(hasChestnut()){
+      const ok = allowedDates().filter(ds => ds >= calMinDate);
+      return ok.length ? "含焦糖栗子限定款，僅 " + dateRangeText(ok) + " 可取貨"
+                       : "焦糖栗子限定款與潘納朵尼沒有共同的取貨日期，請分開下單（潘納朵尼可選宅配）";
+    }
+    if(hasGroup("pan") && hasGroup("sh")){
+      const ok = pickupLeft();
+      return ok.length ? "潘納朵尼自取僅限 " + ok.map(md).join("、") + "，同一張訂單的聖多諾黑也在這天取貨"
+                       : "潘納朵尼的自取日已截止，請與聖多諾黑分開下單（潘納朵尼可選宅配）";
+    }
+    return "";
+  }
+
+  function setHint(text, warn){
+    const h = $("date-hint");
+    h.textContent = text;
+    h.classList.toggle("warn", !!warn);
+  }
+
+  const monthIdx = (y,m) => y*12 + m;
+  function calBounds(){
+    const n = new Date();
+    const lo = monthIdx(n.getFullYear(), n.getMonth());
+    const last = OPEN_DATES[OPEN_DATES.length-1] || ymd(n);
+    const hi = Math.max(lo, monthIdx(+last.slice(0,4), +last.slice(5,7)-1));
+    return {lo, hi};
+  }
+
+  // 日曆跳到「目前品項最近可訂」的那個月
+  function jumpToFirstOpen(){
+    const first = allowedDates().find(ds => ds >= calMinDate) || ymd(new Date());
+    calYear = +first.slice(0,4); calMonth = +first.slice(5,7) - 1;
+  }
+
+  function calNav(dir){
+    const {lo, hi} = calBounds();
+    const t = monthIdx(calYear, calMonth) + dir;
+    if(t < lo || t > hi) return;
+    calYear = Math.floor(t/12); calMonth = t % 12;
+    renderCal();
+  }
+
+  function renderCal(){
+    $("calMonth").textContent = calYear + " 年 " + (calMonth+1) + " 月";
+    const {lo, hi} = calBounds(), cur = monthIdx(calYear, calMonth);
+    $("calPrev").disabled = cur <= lo;
+    $("calNext").disabled = cur >= hi;
+
+    const grid = $("calGrid");
+    while(grid.children.length > 7) grid.removeChild(grid.lastChild);
+
+    const firstDay = new Date(calYear, calMonth, 1).getDay();
+    const daysInMonth = new Date(calYear, calMonth+1, 0).getDate();
+    const selectedVal = $("f-date").value;
+
+    for(let i=0; i<firstDay; i++){
+      const el = document.createElement("div");
+      el.className = "cal-day empty";
+      grid.appendChild(el);
+    }
+
+    for(let d=1; d<=daysInMonth; d++){
+      const dateStr = calYear + "-" + String(calMonth+1).padStart(2,"0") + "-" + String(d).padStart(2,"0");
+      const el = document.createElement("div");
+      const numEl = document.createElement("div");
+      numEl.className = "day-num"; numEl.textContent = d;
+      const dots = document.createElement("div");
+      dots.className = "day-dots";
+      el.appendChild(numEl); el.appendChild(dots);
+
+      const note = dateNote(dateStr);
+      const isSelected = dateStr === selectedVal;
+
+      if(note || isSelected){
+        el.className = "cal-day open" + (isSelected ? " selected" : "");
+        dots.appendChild(Object.assign(document.createElement("div"),{className:"day-dot"}));
+        el.setAttribute("role","button");
+        el.tabIndex = 0;
+        el.setAttribute("aria-label", prettyDate(dateStr) + " 可預訂");
+        if(!isSelected) el.onclick = () => selectDate(dateStr, note);
+      } else {
+        el.className = "cal-day " + (dateStr < calMinDate ? "past" : "closed");
+      }
+      grid.appendChild(el);
+    }
+    if(window.gsap && !window.__calQuiet){
+      gsap.fromTo(grid.querySelectorAll(".cal-day:not(.empty)"),{opacity:0,y:6},{opacity:1,y:0,duration:0.35,stagger:0.012,ease:"power2.out",overwrite:true,clearProps:"transform"});
+    }
+  }
+
+  function selectDate(dateStr, note){
+    $("f-date").value = dateStr;
+    setHint("✓ " + prettyDate(dateStr) + " · " + note, false);
+    clearErr("date");
+    window.__calQuiet=true; renderCal(); window.__calQuiet=false;
+    updateSummary();
+    if(window.gsap){
+      const s=document.querySelector(".cal-day.selected");
+      if(s) gsap.fromTo(s,{scale:0.85},{scale:1,duration:0.45,ease:"back.out(2.5)",clearProps:"transform"});
+      gsap.fromTo("#date-hint",{opacity:0,y:-4},{opacity:1,y:0,duration:0.4});
+    }
+  }
+
+  // ── 預訂明細 ──
+  function lineName(l){
+    return l.item.名稱 + (l.item.group==="pan" ? " " + l.item.規格.replace(/\s/g,"") : "") + (l.item.客製 && letter ? "｜" + letter : "");
+  }
+  function totals(){
+    let sum = 0, unknown = false, n = 0;
+    lines().forEach(l => { n += l.qty; if(l.item.價格) sum += l.item.價格 * l.qty; else unknown = true; });
+    return {sum, unknown, n};
+  }
+  function totalText(){
+    const t = totals();
+    if(!t.n) return "—";
+    if(t.unknown) return t.sum ? money(t.sum + shipFee()) + " ＋ 潘納朵尼待確認" : "價格待確認";
+    return money(t.sum + shipFee());   // 宅配時含運費
+  }
+  // 寫進訂單表單的文字
+  function typeText(){
+    return lines().map(l => lineName(l) + (l.item.價格 ? "（NT$" + l.item.價格.toLocaleString("en-US") + "）" : "") + " ×" + l.qty).join("；");
+  }
+  function qtyText(){
+    const p = lines().filter(l=>l.item.group==="pan").reduce((a,l)=>a+l.qty,0);
+    const s = lines().filter(l=>l.item.group==="sh").reduce((a,l)=>a+l.qty,0);
+    return "共 " + (p+s) + " 個" + (p && s ? "（潘納朵尼 " + p + "、聖多諾黑 " + s + "）" : "");
+  }
+
+  function updateSummary(){
+    const ls = lines();
+    $("sum-lines").innerHTML = ls.length
+      ? ls.map(l => `<div class="a-line"><span class="n">${esc(lineName(l))}</span><span class="q">× ${l.qty}</span></div>`).join("")
+      : `<div class="empty">尚未選擇品項</div>`;
+    const put = (id, val) => { const el = $(id); el.textContent = val || "尚未選擇"; el.classList.toggle("empty", !val); };
+    put("sum-date", $("f-date").value ? prettyDate($("f-date").value) : "");
+    put("sum-time", $("f-time").value);
+    const dv = shipMode === "delivery";
+    $("sum-mode").textContent = dv ? "宅配到府" : "門市自取";
+    $("row-date").style.display = $("row-time").style.display = dv ? "none" : "";
+    $("row-ship").style.display = $("row-shipday").style.display = dv ? "" : "none";
+    $("sum-ship").textContent = money(CONFIG.宅配.運費);
+    $("asideNoteLine").textContent = dv ? "宅配統一於 " + mdDow(CONFIG.宅配.寄出日) + " 寄出" : "取貨時間僅限 14:00 – 18:00";
+    const tot = $("sum-total"), txt = totalText();
+    tot.textContent = txt;
+    tot.classList.toggle("small", !/^NT\$ [\d,]+$/.test(txt) && txt !== "—");
+    updateBar();
+  }
+
+  // 初始化：帶入另一頁留下的選擇
+  loadShared();
+  if($("f-letter")) $("f-letter").value = letter;
+  if(hasGroup("sh")) openAddon(false);
+  calMinDate = minDate();
+  paintCart();
+  syncMode();
+  setHint(limitNote(), false);
+  jumpToFirstOpen();
+  renderCal();
+  updateSummary();
+
+  // Validation step 1
+  function goToPayment(){
+    // 品項與日期再核對一次（例如選了日期後才改品項）
+    const d = $("f-date").value;
+    if(d && !dateNote(d)){ $("f-date").value = ""; renderCal(); updateSummary(); }
+    syncMode();
+    const dv = shipMode === "delivery";
+
+    const checks = [
+      ["type",   !lines().length],
+      ["letter", cart["sh-letter"] > 0 && !letter],
+      ["date",   !dv && !$("f-date").value],
+      ["time",   !dv && !$("f-time").value],
+      ["addr",   dv && !$("f-addr").value.trim()],
+      ["name",   !$("f-name").value.trim()],
+      ["phone",  !$("f-phone").value.trim()],
+    ];
+    let firstBad = null;
+    checks.forEach(([k,bad])=>{
+      const el = $("f-"+k), errEl = $("err-"+k);
+      if(el && el.classList.contains("form-input")) el.classList.toggle("error", bad);
+      errEl.classList.toggle("show", bad);
+      if(bad && !firstBad) firstBad = errEl;
+    });
+    if(firstBad){
+      $("asideErr").classList.add("show");
+      firstBad.scrollIntoView({behavior:"smooth", block:"center"});
+      return;
+    }
+    $("asideErr").classList.remove("show");
+
+    const date = $("f-date").value;
+    const dateNoteTxt = CONFIG.開放日期[date] ? "（" + CONFIG.開放日期[date] + "）" : "";
+    const pickRows = dv
+      ? `<div class="m-row"><span class="k">宅配</span><span class="v">${esc($("f-addr").value.trim())}</span></div>` +
+        `<div class="m-row"><span class="k">寄出</span><span class="v">${esc(mdDow(CONFIG.宅配.寄出日))} 統一寄出</span></div>` +
+        `<div class="m-row"><span class="k">運費</span><span class="v">${esc(money(CONFIG.宅配.運費))}</span></div>`
+      : `<div class="m-row"><span class="k">取貨</span><span class="v">${esc(prettyDate(date) + " " + $("f-time").value + dateNoteTxt)}</span></div>`;
+    $("orderMini").innerHTML =
+      lines().map(l=>`<div class="m-row"><span class="k">品項</span><span class="v">${esc(lineName(l))} × ${l.qty}</span></div>`).join("") +
+      pickRows +
+      `<div class="m-row total"><span class="k">應付金額</span><span class="v"${/^NT\$ [\d,]+$/.test(totalText()) ? "" : ' style="font-family:inherit;font-size:14px"'}>${esc(totalText())}</span></div>`;
+
+    swapStep($("formCard"), $("paymentStep"));
+  }
+
+  // 步驟切換（表單 → 付款 → 完成）
+  function swapStep(fromEl, toEl){
+    const reveal=()=>{
+      toEl.classList.remove("is-hidden");
+      updateBar();
+      $("order-sec").scrollIntoView({behavior:"smooth"});
+      if(!window.gsap) return;
+      gsap.fromTo(toEl,{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"power3.out",clearProps:"transform"});
+      const kids=toEl.querySelectorAll(".payment-header,.order-mini,.pay-card,.success-icon,h3,.order-summary,.summary-row,.confirm-btn,.back-link");
+      if(kids.length && toEl.id!=="formCard") gsap.fromTo(kids,{opacity:0,y:14},{opacity:1,y:0,duration:0.55,stagger:0.07,delay:0.2,ease:"power2.out",clearProps:"transform"});
+      if(toEl.id==="successCard"){
+        gsap.fromTo(".success-icon",{scale:0,rotate:-90},{scale:1,rotate:0,duration:0.9,ease:"elastic.out(1,0.5)",delay:0.2});
+      }
+    };
+    if(window.gsap){
+      gsap.to(fromEl,{opacity:0,y:-16,duration:0.3,ease:"power2.in",onComplete:()=>{
+        fromEl.classList.add("is-hidden"); gsap.set(fromEl,{clearProps:"opacity,transform"}); updateBar(); reveal();
+      }});
+    } else { fromEl.classList.add("is-hidden"); reveal(); }
+  }
+
+  function backToForm(){ swapStep($("paymentStep"), $("formCard")); }
+
+  let selectedPay="";
+  function selectPay(type){
+    selectedPay=type;
+    document.querySelectorAll(".pay-card").forEach(el=>el.classList.remove("selected"));
+    document.querySelectorAll(".pay-detail").forEach(el=>el.classList.remove("show"));
+    $("card-"+type).classList.add("selected");
+    $("detail-"+type).classList.add("show");
+    $("pay-err").style.display="none";
+    if(window.gsap){
+      gsap.fromTo("#card-"+type,{scale:0.96},{scale:1,duration:0.4,ease:"back.out(3)",clearProps:"transform"});
+      gsap.fromTo("#detail-"+type,{opacity:0,y:12,height:0},{opacity:1,y:0,height:"auto",duration:0.5,ease:"power3.out",clearProps:"height"});
+    }
+  }
+
+  let submitted = false, lastOrderText = "";
+  $("copyBtn").addEventListener("click", async ()=>{
+    const b = $("copyBtn");
+    let ok = false;
+    try{ await navigator.clipboard.writeText(lastOrderText); ok = true; }
+    catch(e){
+      const ta = document.createElement("textarea");
+      ta.value = lastOrderText; ta.setAttribute("readonly",""); ta.style.cssText = "position:fixed;opacity:0";
+      document.body.appendChild(ta); ta.select();
+      try{ ok = document.execCommand("copy"); }catch(e2){}
+      ta.remove();
+    }
+    b.textContent = ok ? "已複製，貼到 LINE 即可" : "無法自動複製，請截圖";
+    setTimeout(()=>{ b.textContent = "複製訂單內容"; }, 2600);
+  });
+  function submitOrder(){
+    if(!selectedPay){$("pay-err").style.display="block";return;}
+    if(submitted) return;
+    submitted = true;
+    const get=id=>$(id).value.trim();
+    const name=get("f-name"),phone=get("f-phone"),date=get("f-date"),time=get("f-time"),note=get("f-note");
+    const type=typeText(), qty=qtyText(), total=totalText();
+    const letterVal = cart["sh-letter"] > 0 ? letter : "";
+    const payName = selectedPay==="linepay"?"LINE Pay":"銀行轉帳";
+    const dv = shipMode === "delivery", addr = get("f-addr"), feeTxt = money(CONFIG.宅配.運費);
+
+    // Google Forms 串接（與聖多諾黑預訂頁寫進同一張訂單表）
+    const GOOGLE_FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSfr7bGAneA6P5bw25tm4mGbAYqqQ4HWG3sNO2cMNr0e3kFR2g/formResponse";
+    const fd=new FormData();
+    fd.append("entry.751110428",  name);
+    fd.append("entry.1608593785", phone);
+    fd.append("entry.814125624",  type);
+    fd.append("entry.750592462",  letterVal||"—");
+    fd.append("entry.102950312",  qty);
+    fd.append("entry.2090225164", dv ? "宅配（" + md(CONFIG.宅配.寄出日) + " 寄出）" : date);
+    fd.append("entry.1482567989", dv ? "宅配" : time);
+    fd.append("entry.1060073663", payName);
+    fd.append("entry.975647713",  "【潘納朵尼預訂頁】" + (dv ? "【宅配】收件地址：" + addr + "｜運費 " + feeTxt + "（已含在應付金額）｜" : "") + "應付金額：" + total + (note ? "\n" + note : ""));
+    fetch(GOOGLE_FORM_URL,{method:"POST",mode:"no-cors",body:fd}).catch(()=>{});
+
+    const rows=[
+      ["姓名",name],["電話",phone],
+      ...lines().map(l=>["品項", lineName(l) + " × " + l.qty]),
+      ...(dv ? [["取貨方式","宅配到府"],["收件地址",addr],["寄出日期",mdDow(CONFIG.宅配.寄出日)],["宅配運費",feeTxt]]
+             : [["取貨方式","門市自取"],["取貨日期",prettyDate(date)],["取貨時段",time]]),
+      ["付款方式",payName],
+      ["應付金額",total],
+      ...(note?[["備註",note]]:[])
+    ];
+    $("orderSummary").innerHTML=
+      rows.map(([k,v])=>`<div class="summary-row"><span class="k">${k}</span><span>${esc(v)}</span></div>`).join("");
+    lastOrderText = "【預訂】\n" + rows.map(([k,v]) => k + "：" + v).join("\n");
+    try{ localStorage.removeItem(STORE_KEY); }catch(e){}
+    if(dv) $("successNote").textContent = "宅配統一於 " + mdDow(CONFIG.宅配.寄出日) + " 寄出";
+    swapStep($("paymentStep"), $("successCard"));
+  }
+
+  // Clear errors
+  ["name","phone","addr"].forEach(k=>{
+    $("f-"+k).addEventListener("input",()=>{ $("f-"+k).classList.remove("error"); clearErr(k); });
+  });
+
+  // Lightbox
+  let lbReturn = null;
+  function openLightbox(el){
+    const lb=$("lightbox"), img=$("lightbox-img"), src=el.querySelector("img");
+    img.src=src.src; img.alt=src.alt||"";
+    lbReturn = el;
+    lb.classList.add("open");
+    lb.querySelector(".lightbox-close").focus({preventScroll:true});
+    document.body.style.overflow="hidden";
+    if(window.gsap){
+      gsap.fromTo(lb,{opacity:0},{opacity:1,duration:0.35});
+      gsap.fromTo(img,{scale:0.88,y:20},{scale:1,y:0,duration:0.6,ease:"power3.out"});
+    }
+  }
+  function closeLightbox(){
+    const lb=$("lightbox");
+    if(!lb.classList.contains("open")) return;
+    document.body.style.overflow="";
+    if(lbReturn){ lbReturn.focus({preventScroll:true}); lbReturn = null; }
+    if(window.gsap){
+      gsap.to("#lightbox-img",{scale:0.92,duration:0.25,ease:"power2.in"});
+      gsap.to(lb,{opacity:0,duration:0.3,onComplete:()=>{lb.classList.remove("open");gsap.set(lb,{clearProps:"opacity"});}});
+    } else lb.classList.remove("open");
+  }
+  document.addEventListener("keydown",e=>{
+    if(e.key==="Escape") closeLightbox();
+    if((e.key==="Enter" || e.key===" ") && e.target.matches && e.target.matches('[role="button"][tabindex]')){ e.preventDefault(); e.target.click(); }
+  });
+
+  // 影片：主視覺可暫停；製程短片捲到畫面內才播放，點一下可暫停／播放
+  (function(){
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const hero = $("heroVideo"), hBtn = $("heroToggle");
+    if(hero && hBtn){
+      const paint = () => { hBtn.classList.toggle("paused", hero.paused); hBtn.setAttribute("aria-label", (hero.paused ? "播放" : "暫停") + "背景影片"); };
+      if(reduce){ hero.removeAttribute("autoplay"); hero.pause(); }
+      hero.addEventListener("play", paint); hero.addEventListener("pause", paint); paint();
+      hBtn.addEventListener("click", () => { if(hero.paused) hero.play().catch(()=>{}); else hero.pause(); });
+    }
+    const io = ("IntersectionObserver" in window) ? new IntersectionObserver(es=>{
+      es.forEach(e=>{ if(e.isIntersecting && !e.target._off) e.target.play().catch(()=>{}); else e.target.pause(); });
+    },{threshold:0.35}) : null;
+    document.querySelectorAll(".process-item").forEach(it=>{
+      const v = it.querySelector("video"), name = it.querySelector(".t").textContent;
+      v._off = reduce;
+      const sync = () => { it.classList.toggle("paused", v._off); it.setAttribute("aria-label", (v._off ? "播放" : "暫停") + "影片：" + name); };
+      sync();
+      it.addEventListener("click", () => { v._off = !v._off; sync(); if(v._off) v.pause(); else v.play().catch(()=>{}); });
+      if(io) io.observe(v); else if(!v._off) v.play().catch(()=>{});
+    });
+  })();
+
+  // ══════════════════════════════════════════
+  // ✨ GSAP 動畫
+  // ══════════════════════════════════════════
+  (function(){
+    if(!window.gsap){ document.querySelectorAll(".reveal-curtain").forEach(c=>c.style.display="none"); return; }
+    gsap.registerPlugin(ScrollTrigger);
+    const mm = gsap.matchMedia();
+
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      const ease = "power3.out";
+
+      // ── Hero 進場 ──
+      gsap.set(".hero-bg video",{scale:1.12});
+      gsap.timeline({defaults:{ease}})
+        .to(".hero-bg video",{scale:1,duration:2.4,ease:"power2.out"},0)
+        .from("#nav",{y:-30,opacity:0,duration:1},0.3)
+        .from(".hero-tag",{y:20,opacity:0,duration:0.9},0.5)
+        .from(".hero-line>span",{yPercent:110,duration:1.2,stagger:0.15},0.6)
+        .from(".hero-sub",{y:20,opacity:0,duration:0.9},1.1)
+        .from(".hero-btns a",{y:20,opacity:0,duration:0.8,stagger:0.12},1.3)
+        .from(".hero-note",{y:14,opacity:0,duration:0.9},1.6);
+
+      // ── Hero 視差 ──
+      gsap.to(".hero-bg",{yPercent:18,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+      gsap.to(".hero-inner",{yPercent:-30,opacity:0,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"80% top",scrub:true}});
+
+      // ── 區塊標題 ──
+      gsap.utils.toArray("section").forEach(sec=>{
+        const heads = sec.querySelectorAll(":scope > .sec-tag, :scope > .sec-title, :scope > .sec-sub");
+        if(!heads.length) return;
+        gsap.from(heads,{y:28,opacity:0,duration:1,stagger:0.12,ease,scrollTrigger:{trigger:sec,start:"top 75%"}});
+      });
+
+      // ── 圖片簾幕揭開 ──
+      gsap.utils.toArray(".reveal-img").forEach(box=>{
+        const curtain=box.querySelector(".reveal-curtain"), img=box.querySelector("img");
+        gsap.timeline({scrollTrigger:{trigger:box,start:"top 85%"}})
+          .fromTo(curtain,{scaleX:1},{scaleX:0,transformOrigin:"right",duration:1.1,ease:"power4.inOut"})
+          .fromTo(img,{scale:1.25},{scale:1,duration:1.4,ease:"power3.out",clearProps:"transform"},0.15);
+      });
+
+      // ── 口味 ──
+      gsap.utils.toArray(".flavour").forEach(f=>{
+        const info = f.querySelector(".product-info");
+        gsap.from(info,{x:f.classList.contains("flip") ? -40 : 40,opacity:0,duration:1,ease,clearProps:"transform",scrollTrigger:{trigger:info,start:"top 84%"}});
+        gsap.from(info.querySelectorAll(".spec-row,.price-row"),{x:-16,opacity:0,duration:0.6,stagger:0.07,ease,scrollTrigger:{trigger:info,start:"top 78%"}});
+      });
+
+      // ── 一句話：捲動時一個字一個字亮起來 ──
+      const st = $("statementText");
+      if(st){
+        const PUNCT = "，。、！？；：";
+        const wrap = node => {
+          Array.from(node.childNodes).forEach(n=>{
+            if(n.nodeType === 3){
+              const f = document.createDocumentFragment(); let last = null;
+              Array.from(n.textContent).forEach(c=>{
+                if(PUNCT.includes(c) && last){ last.textContent += c; return; }   // 標點跟著前一個字，不會單獨掉到下一行
+                last = document.createElement("span"); last.className = "ch"; last.textContent = c; f.appendChild(last);
+              });
+              n.replaceWith(f);
+            } else if(n.nodeName !== "BR") wrap(n);
+          });
+        };
+        st.setAttribute("aria-label", st.textContent);
+        wrap(st);
+        gsap.fromTo(st.querySelectorAll(".ch"),{opacity:0.16},{opacity:1,stagger:0.05,ease:"none",scrollTrigger:{trigger:st,start:"top 85%",end:"bottom 50%",scrub:0.5}});
+        gsap.fromTo(".statement-bg",{yPercent:-8},{yPercent:8,ease:"none",scrollTrigger:{trigger:".statement",start:"top bottom",end:"bottom top",scrub:true}});
+      }
+
+      // ── 製程、食材 ──
+      gsap.from(".process-item",{y:40,opacity:0,duration:0.9,stagger:0.12,ease,scrollTrigger:{trigger:".process-grid",start:"top 82%"}});
+      gsap.from(".ing-row",{x:-16,opacity:0,duration:0.6,stagger:0.06,ease,scrollTrigger:{trigger:".ing-list",start:"top 80%"}});
+
+      // ── 同場預訂 ──
+      gsap.from(".noel-info > *",{y:20,opacity:0,duration:0.8,stagger:0.08,ease,scrollTrigger:{trigger:".noel-info",start:"top 80%"}});
+
+      // ── 預訂須知 ──
+      gsap.from(".notice-box",{y:40,opacity:0,duration:1,ease,scrollTrigger:{trigger:".notice-box",start:"top 80%"}});
+      gsap.utils.toArray(".notice-item").forEach(item=>{
+        gsap.timeline({scrollTrigger:{trigger:item,start:"top 88%"}})
+          .from(item,{x:-24,opacity:0,duration:0.7,ease},0)
+          .from(item.querySelector(".ni-dash"),{scaleX:0,transformOrigin:"left",duration:0.6,ease:"power2.out"},0.15);
+      });
+      gsap.from(".notice-alert",{scale:0.96,opacity:0,duration:0.8,ease,scrollTrigger:{trigger:".notice-alert",start:"top 90%"}});
+
+      // ── 預訂表單 ──
+      gsap.from(".form-card",{y:50,opacity:0,duration:1.1,ease,clearProps:"transform",scrollTrigger:{trigger:".form-card",start:"top 80%"}});
+      gsap.from(".order-aside",{y:50,opacity:0,duration:1.1,delay:0.15,ease,clearProps:"transform",scrollTrigger:{trigger:".order-wrap",start:"top 80%"}});
+      gsap.from(".order-facts > div",{y:16,opacity:0,duration:0.7,stagger:0.1,ease,scrollTrigger:{trigger:".order-facts",start:"top 85%"}});
+
+      // ── Footer ──
+      gsap.from(".footer-inner > *",{y:24,opacity:0,duration:0.9,stagger:0.15,ease,scrollTrigger:{trigger:"footer",start:"top 90%"}});
+
+      // ── 按鈕磁吸微動 ──
+      document.querySelectorAll(".btn-ghost,.btn-fill,.btn-dark,.submit-btn,.confirm-btn").forEach(btn=>{
+        btn.addEventListener("mousemove",e=>{
+          const r=btn.getBoundingClientRect();
+          gsap.to(btn,{x:(e.clientX-r.left-r.width/2)*0.12,y:(e.clientY-r.top-r.height/2)*0.25,duration:0.4,ease:"power2.out"});
+        });
+        btn.addEventListener("mouseleave",()=>gsap.to(btn,{x:0,y:0,duration:0.6,ease:"elastic.out(1,0.4)"}));
+      });
+
+      // ── 自訂游標小金點 ──
+      const dot=$("cursorDot");
+      if(dot && window.matchMedia("(hover:hover)").matches){
+        const xTo=gsap.quickTo(dot,"x",{duration:0.25,ease:"power3"}), yTo=gsap.quickTo(dot,"y",{duration:0.25,ease:"power3"});
+        window.addEventListener("mousemove",e=>{xTo(e.clientX-4);yTo(e.clientY-4);gsap.to(dot,{opacity:1,duration:0.3});});
+        document.addEventListener("mouseleave",()=>gsap.to(dot,{opacity:0,duration:0.3}));
+        document.querySelectorAll("a,button,.pay-card").forEach(el=>{
+          el.addEventListener("mouseenter",()=>gsap.to(dot,{scale:3,duration:0.3}));
+          el.addEventListener("mouseleave",()=>gsap.to(dot,{scale:1,duration:0.3}));
+        });
+      }
+      return () => {};
+    });
+
+    // 減少動態偏好：直接把簾幕拿掉
+    mm.add("(prefers-reduced-motion: reduce)", () => {
+      gsap.set(".reveal-curtain",{display:"none"});
+    });
+
+    window.addEventListener("load",()=>ScrollTrigger.refresh());
+  })();
+</script>
+</body>
+</html>
